@@ -1,0 +1,15 @@
+
+    NACA 0002
+    PPAR
+    N
+    300
+    
+    
+    OPER
+    ITER 300
+    ALFA 15
+    DUMP
+    NACA_AIRFOILS/NACA0002tw.txt
+
+    QUIT
+    
